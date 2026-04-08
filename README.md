@@ -6,7 +6,7 @@
 
 1. Клонируйте репозиторий:
 ```bash
-git clone <repository-url>
+git clone https://github.com/rasnzz/tg_bio_parser.git
 cd telegram_bio_parser
 ```
 
@@ -16,7 +16,6 @@ pip install -r requirements.txt
 ```
 
 3. Получите API ID и API Hash:
-   - Зарегистрируйте своё приложение на https://my.telegram.org/apps
    - Заполните `.env` файл данными из `.env.example`
 
 4. Скопируйте `.env.example` в `.env` и укажите свои данные:
@@ -66,15 +65,3 @@ python main.py
 - tiktok
 - facebook
 - github
-
-## Требования
-
-- Python 3.7+
-- Аккаунт Telegram
-- Зарегистрированное приложение на my.telegram.org
-
-## Важно
-
-- Соблюдайте правила использования API Telegram
-- Не отправляйте слишком много запросов за короткий период времени
-- Используйте этот инструмент ответственно и в соответствии с законодательством
